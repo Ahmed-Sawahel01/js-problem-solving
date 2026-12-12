@@ -2,8 +2,8 @@
 
 var userName = window.prompt("Please enter your name:");
 var age = window.prompt("Please enter your age:");
-var yaerOfBorn = 2026 - age;
-console.log("Hello " + userName + "! you are " + age + " years old and you were born around " + yaerOfBorn);
+var yearOfBorn = 2026 - age;
+console.log("Hello " + userName + "! You are " + age + " years old and you were born around " + yearOfBorn);
 _______________________________________________________________________________________________________________________ */
 
 /* // 2. Currency Converter
@@ -22,7 +22,7 @@ var num = Number(window.prompt('Please enter a number'));
 if(num % 2 === 0 ){
     console.log(num + " is an even number")
 } else{
-    console.log(num + " is odd number")
+    console.log(num + " is an odd number")
 }
 _______________________________________________________________________________________________________________________ */
 
@@ -31,9 +31,9 @@ ________________________________________________________________________________
 var hour = 25;
 
 if(hour > 0 && hour <= 11){
-    console.log("Good afternoon!")
-}else if(hour > 11 && hour <= 17) {
     console.log("Good morning!")
+}else if(hour > 11 && hour <= 17) {
+    console.log("Good afternoon!")
 } else {
     console.log("Good evening!") 
 }
@@ -70,7 +70,7 @@ switch(operator){
         console.log( String(num1) + " * " + String(num2) +  " = "  + (num1 * num2))
         break;
     case "/":
-        console.log( String(num1) + " / " + String(num2) +  " = "  + (num1 / num2).toFixed(2))
+        console.log( String(num1) + " / " + String(num2) +  " = "  + (num1 / num2))
         break;
 }
 _______________________________________________________________________________________________________________________ */
@@ -126,7 +126,7 @@ ________________________________________________________________________________
 /* // 12. Movie Access Checker
 
 var age = Number(window.prompt('Please enter your age'))
-var hasTicket = Boolean(window.prompt('Do you have a ticket? (yes / no )')) === "yes"
+var hasTicket = window.prompt('Do you have a ticket? (yes / no )') === "yes"
 
 if (age >= 18 || hasTicket){
     console.log("Access granted: true")
@@ -213,7 +213,7 @@ var currentBalance = Number(window.prompt('Please enter your currentBalance'));
 var amount
 switch(operation){
     case 1:
-        console.log("Your balance is : $" + currentBalance)
+        console.log("Your balance is: $" + currentBalance)
         break
     case 2:
         amount = Number(window.prompt('Please enter an amount'));
